@@ -1,14 +1,14 @@
 {
-  "generated": "2026-11-28T03:26:50+08:00",
-  "count": 14290,
-  "clusters": 928,
+  "generated": "2026-11-29T05:41:41+08:00",
+  "count": 14369,
+  "clusters": 936,
   "sources_ok": 109,
   "sources": 114,
   "failed": [
     "华尔街日报中文网",
     "卫报",
+    "教育周刊",
     "天空体育",
-    "Breaking Defense",
-    "世界卫生组织 · 推特"
+    "Breaking Defense"
   ]
 }
