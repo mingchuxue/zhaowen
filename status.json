@@ -1,13 +1,14 @@
 {
-  "generated": "2026-11-30T05:41:42+08:00",
-  "count": 14183,
-  "clusters": 945,
-  "sources_ok": 110,
+  "generated": "2026-12-01T14:46:23+08:00",
+  "count": 15503,
+  "clusters": 1046,
+  "sources_ok": 109,
   "sources": 114,
   "failed": [
+    "华尔街见闻",
     "华尔街日报中文网",
     "卫报",
     "天空体育",
-    "Breaking Defense"
+    "BBC World · 推特"
   ]
 }
