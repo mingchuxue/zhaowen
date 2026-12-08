@@ -1,13 +1,15 @@
 {
-  "generated": "2026-12-07T23:06:48+08:00",
-  "count": 15602,
-  "clusters": 927,
-  "sources_ok": 110,
+  "generated": "2026-12-09T02:10:04+08:00",
+  "count": 13826,
+  "clusters": 850,
+  "sources_ok": 108,
   "sources": 114,
   "failed": [
     "华尔街见闻",
     "华尔街日报中文网",
     "卫报",
-    "天空体育"
+    "天空体育",
+    "IGN",
+    "NASA · 推特"
   ]
 }
