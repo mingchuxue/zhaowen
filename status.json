@@ -1,18 +1,17 @@
 {
-  "generated": "2026-12-16T10:14:05+08:00",
-  "count": 14458,
-  "clusters": 912,
-  "sources_ok": 105,
+  "generated": "2026-12-17T07:01:42+08:00",
+  "count": 13835,
+  "clusters": 868,
+  "sources_ok": 106,
   "sources": 114,
   "failed": [
+    "环球网",
     "华尔街见闻",
     "华尔街日报中文网",
     "卫报",
     "天空体育",
     "IGN",
     "美联社 · 推特",
-    "BBC World · 推特",
-    "NASA · 推特",
-    "世界卫生组织 · 推特"
+    "BBC World · 推特"
   ]
 }
