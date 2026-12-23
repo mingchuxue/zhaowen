@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-23T05:25:26+08:00",
-  "count": 13878,
-  "clusters": 930,
-  "sources_ok": 97,
+  "generated": "2026-12-24T02:57:29+08:00",
+  "count": 13590,
+  "clusters": 900,
+  "sources_ok": 99,
   "sources": 114,
   "failed": [
     "华尔街见闻",
@@ -10,8 +10,6 @@
     "卫报",
     "天空体育",
     "IGN",
-    "InsideEVs",
-    "Motor1",
     "美联社 · 推特",
     "BBC World · 推特",
     "彭博社 · 推特",
